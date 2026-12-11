@@ -20,7 +20,7 @@ jobs:
         arch: 'win64_mingw'
 
     - name: Configure with CMake
-      run: cmake -B build -DCMAKE_BUILD_TYPE=Release
+      run: cmake -S kampusKu_Qt -B build -DCMAKE_BUILD_TYPE=Release
 
     - name: Build
       run: cmake --build build --config Release
