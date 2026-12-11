@@ -27,7 +27,7 @@ jobs:
 
     - name: Deploy Qt (windeployqt)
       run: |
-        windeployqt build/Release/YourApp.exe
+        windeployqt build/Release/KampusKu.exe
 
     - name: Upload Artifact
       uses: actions/upload-artifact@v4
