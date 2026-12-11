@@ -1,34 +1,36 @@
-name: Build Windows
+name: Build Windows Executable
 
 on:
-  workflow_dispatch:
   push:
-    branches: [main]
+    branches: [ main, master ]
+  workflow_dispatch:
 
 jobs:
   build:
-    runs-on: windows-2022
+    runs-on: windows-latest
+
     steps:
-      - uses: actions/checkout@v4
+    - uses: actions/checkout@v4
 
-      - name: Install Qt
-        uses: jurplel/install-qt-action@v4
-        with:
-          version: '6.8.3'
-          arch: 'win64_msvc2022_64'
+    - name: Install Qt
+      uses: jurplel/install-qt-action@v4
+      with:
+        version: '6.7.0' # sesuaikan dengan versi Qt kamu
+        target: 'desktop'
+        arch: 'win64_mingw'
 
-      - name: Build
-        run: |
-          cmake -S . -B build
-          cmake --build build --config Release
+    - name: Configure with CMake
+      run: cmake -B build -DCMAKE_BUILD_TYPE=Release
 
-      - name: Collect files
-        run: |
-          mkdir dist
-          Copy-Item build\Release\kampusku.exe dist\
-          windeployqt --release --qmldir . dist\kampusku.exe
+    - name: Build
+      run: cmake --build build --config Release
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: kampusku-windows
-          path: dist
+    - name: Deploy Qt (windeployqt)
+      run: |
+        windeployqt build/Release/YourApp.exe
+
+    - name: Upload Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: windows-build
+        path: build/Release/
