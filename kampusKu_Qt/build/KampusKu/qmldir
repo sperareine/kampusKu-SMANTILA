@@ -1,0 +1,6 @@
+module KampusKu
+typeinfo kampusku.qmltypes
+prefer :/qt/qml/KampusKu/
+Main 1.0 Main.qml
+depends QtQuick
+
