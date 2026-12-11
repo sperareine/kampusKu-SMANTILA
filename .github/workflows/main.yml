@@ -17,7 +17,7 @@ jobs:
       with:
         version: '6.7.0' # sesuaikan dengan versi Qt kamu
         target: 'desktop'
-        arch: 'win64_mingw'
+        arch: 'win64_msvc2019_64'
 
     - name: Configure with CMake
       run: cmake -S kampusKu_Qt -B build -DCMAKE_BUILD_TYPE=Release
