@@ -1,7 +1,10 @@
 cmake_minimum_required(VERSION 3.21)
 project(KampusKu LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
-find_package(Qt6 REQUIRED COMPONENTS Quick QuickControls2)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+if(MSVC)
+    add_compile_options(/Zc:__cplusplus)
+endif()find_package(Qt6 REQUIRED COMPONENTS Quick QuickControls2)
 qt_standard_project_setup(REQUIRES 6.5)
 
 qt_add_executable(kampusku main.cpp)
