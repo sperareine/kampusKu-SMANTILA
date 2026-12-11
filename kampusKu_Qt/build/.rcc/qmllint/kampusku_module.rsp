@@ -1,0 +1,16 @@
+-I
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build
+-I
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/KampusKu
+-I
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build
+-I
+/usr/lib/x86_64-linux-gnu/qt6/qml
+--resource
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/rcc/qmake_KampusKu.qrc
+--resource
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/rcc/kampusku_raw_qml_0.qrc
+--resource
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/rcc/kampusku_raw_res_0.qrc
+--module
+KampusKu

@@ -1,0 +1,15 @@
+-rootPath
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt
+-cmake-output
+-output-file
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/qml_imports/kampusku_build.cmake
+-importPath
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build
+-importPath
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/KampusKu
+-importPath
+/usr/lib/x86_64-linux-gnu/qt6/qml
+-qrcFiles
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/rcc/qmake_KampusKu.qrc
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/rcc/kampusku_raw_qml_0.qrc
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/rcc/kampusku_raw_res_0.qrc

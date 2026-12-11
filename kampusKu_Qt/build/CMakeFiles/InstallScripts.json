@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/hopeine/kampusKu_Qt/build/cmake_install.cmake"
+		"/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

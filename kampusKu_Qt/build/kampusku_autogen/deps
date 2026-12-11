@@ -1,9 +1,9 @@
 kampusku_autogen/timestamp: \
-	/home/hopeine/kampusKu_Qt/CMakeLists.txt \
-	/home/hopeine/kampusKu_Qt/build/.qt/qml_imports/kampusku_conf.cmake \
-	/home/hopeine/kampusKu_Qt/build/CMakeFiles/4.2.3/CMakeCXXCompiler.cmake \
-	/home/hopeine/kampusKu_Qt/build/CMakeFiles/4.2.3/CMakeSystem.cmake \
-	/home/hopeine/kampusKu_Qt/main.cpp \
+	/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/CMakeLists.txt \
+	/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/qml_imports/kampusku_conf.cmake \
+	/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/CMakeFiles/4.2.3/CMakeCXXCompiler.cmake \
+	/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/CMakeFiles/4.2.3/CMakeSystem.cmake \
+	/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/main.cpp \
 	/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapAtomic.cmake \
 	/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapOpenGL.cmake \
 	/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapVulkanHeaders.cmake \

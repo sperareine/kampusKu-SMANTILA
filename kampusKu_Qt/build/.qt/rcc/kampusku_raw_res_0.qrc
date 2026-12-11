@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qt/qml/KampusKu/">
+    <file alias="universities.json">/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/universities.json</file>
+    <file alias="faq.json">/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/faq.json</file>
+  </qresource>
+</RCC>
+

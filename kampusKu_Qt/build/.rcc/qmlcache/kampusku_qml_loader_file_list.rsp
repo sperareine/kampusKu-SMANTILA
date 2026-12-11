@@ -1,0 +1,7 @@
+--resource
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/rcc/qmake_KampusKu.qrc
+--resource
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/rcc/kampusku_raw_qml_0.qrc
+--resource
+/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/.qt/rcc/kampusku_raw_res_0.qrc
+/qt/qml/KampusKu/Main.qml

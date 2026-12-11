@@ -28,8 +28,8 @@ int main(int argc, char *argv[]) {
     QQuickStyle::setStyle("Universal");
     qDebug() << "style:" << QQuickStyle::name();
 
-    QVariantList universities = loadJson(":/qt/qml/KampusKu_Qt/universities.json");
-    QVariantList faq = loadJson(":/qt/qml/KampusKu_Qt/faq.json");
+    QVariantList universities = loadJson("universities.json");
+    QVariantList faq = loadJson("faq.json");
     qDebug() << "universities:" << universities.size() << "faq:" << faq.size();
 
     QQmlApplicationEngine engine;

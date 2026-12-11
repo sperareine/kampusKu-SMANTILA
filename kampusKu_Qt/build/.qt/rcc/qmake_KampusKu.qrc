@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/KampusKu">
+    <file alias="qmldir">/home/hopeine/kampusKu-SMANTILA/kampusKu_Qt/build/KampusKu/qmldir</file>
+  </qresource>
+</RCC>
+
