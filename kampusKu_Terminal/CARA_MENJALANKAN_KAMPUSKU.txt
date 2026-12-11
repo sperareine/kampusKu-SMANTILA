@@ -1,0 +1,33 @@
+KAMPUSKU
+======================================
+
+Isi folder:
+  - INFOUNIV.cpp       : kode sumber program (C++)
+  - INFOUNIV.exe       : program siap jalan (khusus Windows)
+  - DATAuniv.tsv   : data universitas
+  - faq.txt        : data FAQ
+
+CARA 1 - Windows (paling mudah)
+-------------------------------
+  1. Ekstrak file zip ini terlebih dahulu (klik kanan > Extract All).
+  2. Klik dua kali INFOUNIV.exe.
+  3. Menu program akan tampil.
+
+CARA 2 - Compile sendiri (Windows / Mac / Linux)
+------------------------------------------------
+  1. Buka terminal di dalam folder ini.
+  2. Compile:
+       g++ -std=c++11 hihu.cpp -o hihu
+  3. Jalankan:
+       Windows     : INFOUNIV.exe
+       Mac / Linux : ./INFOUNIV
+
+CATATAN PENTING
+---------------
+  - File DATAuniv.tsv dan faq.txt harus tetap berada di folder
+    yang SAMA dengan program, karena program membaca data dari
+    kedua file tersebut.
+  - Jangan membuka INFOUNIV.exe langsung dari dalam file zip.
+    Ekstrak dulu semua isinya.
+  - Jika Windows menampilkan peringatan SmartScreen, pilih
+    "More info" lalu "Run anyway".
