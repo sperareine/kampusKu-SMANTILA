@@ -15,7 +15,7 @@ jobs:
     - name: Install Qt
       uses: jurplel/install-qt-action@v4
       with:
-        version: '6.7.0' # sesuaikan dengan versi Qt kamu
+        version: '6.7.0'
         target: 'desktop'
         arch: 'win64_msvc2019_64'
 
@@ -27,7 +27,11 @@ jobs:
 
     - name: Deploy Qt (windeployqt)
       run: |
-        windeployqt build/Release/KampusKu.exe
+        windeployqt --qmldir kampusKu_Qt build/Release/KampusKu.exe
+        
+    - name: Copy JSON files
+      run: |
+        copy kampusKu_Qt\*.json build\Release\
 
     - name: Upload Artifact
       uses: actions/upload-artifact@v4
